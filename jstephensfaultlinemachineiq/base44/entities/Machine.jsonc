@@ -1,0 +1,37 @@
+{
+  "name": "Machine",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Machine name"
+    },
+    "assetId": {
+      "type": "string",
+      "description": "Asset identifier"
+    },
+    "location": {
+      "type": "string",
+      "description": "Location or pad"
+    },
+    "warningThreshold": {
+      "type": "number",
+      "description": "Warning score threshold (0-100)",
+      "default": 50
+    },
+    "alarmThreshold": {
+      "type": "number",
+      "description": "Alarm score threshold (0-100)",
+      "default": 80
+    },
+    "scoreOffset": {
+      "type": "number",
+      "description": "Demo score offset for simulation",
+      "default": 0
+    }
+  },
+  "required": [
+    "name",
+    "assetId"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Session",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string",
+      "description": "Email of the user who accessed the app"
+    },
+    "machine_id": {
+      "type": "string",
+      "description": "ID of the machine viewed"
+    },
+    "machine_name": {
+      "type": "string",
+      "description": "Name of the machine viewed"
+    },
+    "action": {
+      "type": "string",
+      "enum": [
+        "app_access",
+        "machine_viewed",
+        "machine_created",
+        "machine_updated",
+        "machine_deleted"
+      ],
+      "description": "Type of activity"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the activity occurred"
+    }
+  },
+  "required": [
+    "action",
+    "timestamp"
+  ]
+}
